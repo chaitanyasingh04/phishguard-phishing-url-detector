@@ -1,0 +1,10 @@
+[project]
+name = "phishguard"
+version = "1.0.0"
+description = "Static phishing-URL detector with an explainable API"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
