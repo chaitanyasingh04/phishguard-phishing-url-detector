@@ -1,4 +1,7 @@
 # PhishGuard: Phishing URL Detector
+## 🚀 Live Demo
+
+**Try PhishGuard:** [Open Live Application](https://phishguard-phishing-url-detector.onrender.com)
 
 A small, end-to-end ML security project: a model that scores how much a URL looks like phishing, an **explainable** REST API, a web UI, tests, CI and Docker.
 
